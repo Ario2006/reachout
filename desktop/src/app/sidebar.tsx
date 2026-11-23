@@ -97,7 +97,7 @@ function ActiveNavEntry({ item, collapsed, base }: { item: NavItem; collapsed: b
           to={item.to}
           aria-current={active ? 'page' : undefined}
           className={cn(base, 'focus-visible:ring-ring focus-visible:ring-2',
-            active ? 'bg-sidebar-accent text-sidebar-accent-foreground' : 'hover:bg-sidebar-accent/60',
+            active ? 'bg-sidebar-accent text-sidebar-accent-foreground shadow-sm ring-1 ring-black/5 dark:ring-white/10' : 'text-muted-foreground hover:bg-sidebar-accent/60 hover:text-sidebar-foreground',
             collapsed && 'justify-center px-0')}
         >
           <Icon className="size-4 shrink-0" aria-hidden />
